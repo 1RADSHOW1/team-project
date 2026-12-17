@@ -10,6 +10,7 @@ using namespace std;
 int main() {
     int choice;
     double price, d, revenue, cost, prof, dist, consumption, fuelPrice, fuelLiters;
+
     do {
         cout << "\n=== Командный проект: сборник расчётов ===\n";
         // === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
