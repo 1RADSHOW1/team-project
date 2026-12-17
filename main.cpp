@@ -57,9 +57,8 @@ int main() {
                 break;
             default:
                 cout << "Такого пункта нет.\n";
-            }
-
-        } while (choice != 0);
+        }
+    } while (choice != 0);
 
     return 0;
 }
