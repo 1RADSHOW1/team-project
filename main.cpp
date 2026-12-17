@@ -1,12 +1,10 @@
 // Командный проект.
-
-// === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-// Команда: Морозов (в. 17), Попков (в. 22, техлид), Грефенштейн (в. 5), Чебатько (в. 27).
+// Команда: Морозов (в. 17), Попков (в. 22, техлид), Грефенштейн (в. 84/90/92), Чебатько (в. 27).
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-#include "grefenstein.h"
 #include "morozov.h"
 #include "popkov.h"
+#include "grefenstein.h"
 #include "chebatko.h"
 // =========================================================================
 
@@ -23,9 +21,9 @@ int main() {
         cout << "2. Длина дуги круга\n";
         cout << "3. Конечная скорость (равноускоренное движение)\n";
         cout << "4. Перемещение (равноускоренное движение)\n";
-        cout << "5. Скидки";
-        cout << "6. Прибыль и маржа";
-        cout << "7. Стоимость поездки на автомобиле";
+        cout << "5. Скидки\n";
+        cout << "6. Прибыль и маржа\n";
+        cout << "7. Стоимость поездки на автомобиле\n";
         cout << "8. Плотность вещества\n";
         cout << "9. Масса вещества\n";
         cout << "10. Объём вещества\n";
@@ -69,8 +67,8 @@ int main() {
                 cin >> price;
                 cout << "Введите процент скидки: ";
                 cin >> d;
-                cout << "Сумма скидки: " << discountAmount(price, d) << endl;
-                cout << "Цена со скидкой: " << priceAfterDiscount(price, d) << endl;
+                cout << "Сумма скидки: " << discountAmount(price, d) << "\n";
+                cout << "Цена со скидкой: " << priceAfterDiscount(price, d) << "\n";
                 break;
             case 6:
                 cout << "Введите выручку: ";
@@ -78,8 +76,8 @@ int main() {
                 cout << "Введите затраты: ";
                 cin >> cost;
                 prof = profit(revenue, cost);
-                cout << "Прибыль: " << prof << endl;
-                cout << "Маржа: " << marginPercent(prof, revenue) << endl;
+                cout << "Прибыль: " << prof << "\n";
+                cout << "Маржа: " << marginPercent(prof, revenue) << "\n";
                 break;
             case 7:
                 cout << "Введите расстояние: ";
@@ -89,8 +87,8 @@ int main() {
                 cout << "Введите цену: ";
                 cin >> fuelPrice;
                 fuelLiters = fuelNeeded(dist, consumption);
-                cout << "Литров топлива нужно: " << fuelLiters << endl;
-                cout << "Стоимость поездки: " << tripCost(fuelLiters, fuelPrice) << endl;
+                cout << "Литров топлива нужно: " << fuelLiters << "\n";
+                cout << "Стоимость поездки: " << tripCost(fuelLiters, fuelPrice) << "\n";
                 break;
             case 8: {
                 double m, v;
@@ -103,14 +101,14 @@ int main() {
                 double rho, v;
                 cout << "Введите плотность rho и объём V: ";
                 cin >> rho >> v;
-                cout << "Масса = " << mass(rho, v) << "\n";
+                cout << "Масса = " << massFromDensity(rho, v) << "\n";
                 break;
             }
             case 10: {
                 double m, rho;
                 cout << "Введите массу m и плотность rho: ";
                 cin >> m >> rho;
-                cout << "Объём = " << volume(m, rho) << "\n";
+                cout << "Объём = " << volumeFromDensity(m, rho) << "\n";
                 break;
             }
             // ==========================================================
